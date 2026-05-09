@@ -1,0 +1,42 @@
+﻿@{
+    ViewBag.Title = "Thanh toán";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<h2 class="text-center mt-4 mb-4">Thông tin thanh toán</h2>
+
+<div class="container">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+
+            <form action="" method="post" class="border p-4 rounded shadow-sm bg-white">
+
+                <div class="mb-3">
+                    <label for="fullname" class="form-label">Họ và tên</label>
+                    <input type="text" name="fullname" class="form-control" required />
+                </div>
+
+                <div class="mb-3">
+                    <label for="phone" class="form-label">Số điện thoại</label>
+                    <input type="text" name="phone" class="form-control" required />
+                </div>
+
+                <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" name="email" class="form-control" required />
+                </div>
+
+                <div class="mb-3">
+                    <label for="address" class="form-label">Địa chỉ giao hàng</label>
+                    <textarea name="address" class="form-control" rows="3" required></textarea>
+                </div>
+                @Html.ValidationMessage("Quantity", new { @class = "text-danger" })
+                <button type="submit" class="btn btn-success w-100 btn-lg">
+                    Xác nhận đặt hàng
+                </button>
+
+            </form>
+
+        </div>
+    </div>
+</div>

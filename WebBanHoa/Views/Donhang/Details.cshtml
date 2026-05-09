@@ -1,0 +1,82 @@
+﻿@model WebBanHoa.Models.Order
+@{
+    ViewBag.Title = "Chi tiết đơn hàng";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<h2 class="text-center mt-4 mb-4">Chi tiết đơn hàng #@Model.OrderId</h2>
+
+<div class="container">
+    <div class="mb-4">
+        <h5>Thông tin khách hàng</h5>
+        <p><strong>Tên:</strong> @Model.CustomerName</p>
+        <p><strong>Số điện thoại:</strong> @Model.Phone</p>
+        <p><strong>Email:</strong> @Model.Email</p>
+        <p><strong>Địa chỉ:</strong> @Model.Address</p>
+        <p><strong>Ngày đặt:</strong> @Model.OrderDate.ToString("dd/MM/yyyy HH:mm")</p>
+        <p>
+            <strong>Trạng thái:</strong>
+            @switch ((Model.Status ?? "").ToLower())
+            {
+                case "pending":
+                    <span class="badge bg-warning text-dark">Chờ xử lý</span>;
+                    break;
+                case "completed":
+                    <span class="badge bg-success">Hoàn thành</span>;
+                    break;
+                case "cancelled":
+                    <span class="badge bg-danger">Hủy</span>;
+                    break;
+                default:
+                    <span class="badge bg-secondary">@Model.Status</span>;
+                    break;
+            }
+        </p>
+        <p><strong>Tổng tiền:</strong> @Model.Total.ToString("N0")₫</p>
+    </div>
+
+    <h5>Sản phẩm trong đơn hàng</h5>
+    <div class="table-responsive">
+        <table class="table table-bordered align-middle text-center">
+            <thead class="table-light">
+                <tr>
+                    <th>Tên sản phẩm</th>
+                    <th>Số lượng</th>
+                    <th>Đơn giá</th>
+                    <th>Thành tiền</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model.OrderDetails == null || !Model.OrderDetails.Any())
+                {
+                    <tr>
+                        <td colspan="4" class="text-muted">Chưa có sản phẩm trong đơn hàng.</td>
+                    </tr>
+                }
+                else
+                {
+                    foreach (var item in Model.OrderDetails)
+                    {
+                        <tr>
+                            <td>@item.Flower_Product.Name</td>
+                            <td>@item.Quantity</td>
+                            <td>@item.UnitPrice.ToString("N0")₫</td>
+                            <td>@((item.Quantity * item.UnitPrice).ToString("N0"))₫</td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="mt-3">
+        <a href="@Url.Action("Index", "Donhang")" class="btn btn-secondary">Quay lại danh sách</a>
+    </div>
+</div>
+
+<style>
+    table.table tbody tr:hover {
+        background-color: #ffe0e9;
+        transition: background-color 0.3s ease;
+    }
+</style>

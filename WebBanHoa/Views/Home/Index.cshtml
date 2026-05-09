@@ -1,0 +1,347 @@
+﻿@model IEnumerable<WebBanHoa.Models.Flower_Product>
+@{
+    ViewBag.Title = "Trang chủ";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<!-- Hero Banner -->
+<div class="hero-banner mb-5">
+    <div class="row align-items-center">
+        <div class="col-lg-6">
+            <h1 class="hero-title">Hoa Tươi Cao Cấp</h1>
+            <p class="hero-subtitle">Mang yêu thương đến từng ngôi nhà</p>
+            <p class="hero-description">Giao hàng nhanh chóng 24/7 - Cam kết hoa tươi 100%</p>
+            <a href="@Url.Action("Index", "SanPham")" class="btn btn-primary btn-lg">
+                <i class="bi bi-bag-heart"></i> Mua Ngay
+            </a>
+        </div>
+        <div class="col-lg-6 text-center">
+            <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=600" alt="Hoa" class="img-fluid hero-image">
+        </div>
+    </div>
+</div>
+
+<!-- Section Title -->
+<div class="section-header text-center mb-5">
+    <h2 class="section-title">Sản Phẩm Nổi Bật</h2>
+    <p class="section-subtitle">Những bó hoa được yêu thích nhất</p>
+</div>
+
+<!-- Product Cards -->
+<div class="row g-4">
+
+    @foreach (var item in Model)
+    {
+        <div class="col-lg-3 col-md-4 col-sm-6">
+            <div class="product-card">
+
+                <!-- IMAGE + OVERLAY + BADGE -->
+                <div class="product-image">
+                    <img src="@item.ImageUrl" alt="@item.Name">
+
+                    <!-- Badge giữ đúng style -->
+                    <div class="product-badge">
+                        @(item.Price > 600000 ? "Hot" : item.Price < 300000 ? "New" : "")
+                    </div>
+
+                    <!-- Overlay giữ y nguyên -->
+                    <div class="product-overlay">
+                        <a href="@Url.Action("ChiTiet", "SanPham", new { id = item.FlowerId })"
+                           class="btn btn-light btn-sm">
+                            <i class="bi bi-eye"></i> Xem
+                        </a>
+
+                        <a href="@Url.Action("AddToCart", "GioHang", new { id = item.FlowerId })"
+                           class="btn btn-danger btn-sm">
+                            <i class="bi bi-cart-plus"></i> Mua
+                        </a>
+                    </div>
+                </div>
+
+                <!-- TEXT INFO -->
+                <div class="product-info">
+                    <h5 class="product-name">@item.Name</h5>
+
+                    <div class="product-rating">
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-fill"></i>
+                        <i class="bi bi-star-half"></i>
+                        <span>(100+)</span>
+                    </div>
+
+                    <div class="product-price">
+                        <span class="price-current">@item.Price.ToString("N0")₫</span>
+
+                        @if (item.Price > 500000)
+                        {
+                            <span class="price-old">@((item.Price + 150000).ToString("N0"))₫</span>
+                        }
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    }
+</div>
+
+
+<!-- CTA Section -->
+<div class="cta-section text-center mt-5">
+    <h3>Không tìm thấy hoa bạn yêu thích?</h3>
+    <p>Xem thêm hơn 500+ mẫu hoa tươi đẹp khác</p>
+    <a href="@Url.Action("Index", "SanPham")" class="btn btn-primary btn-lg">
+        Xem Tất Cả Sản Phẩm <i class="bi bi-arrow-right"></i>
+    </a>
+</div>
+
+<style>
+    /* Hero Banner */
+    .hero-banner {
+        background: linear-gradient(135deg, #fff5f7 0%, #ffe0e9 100%);
+        padding: 60px 40px;
+        border-radius: 20px;
+        box-shadow: 0 10px 30px rgba(255, 107, 157, 0.1);
+    }
+
+    .hero-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 3.5rem;
+        font-weight: 700;
+        background: linear-gradient(135deg, #ff6b9d 0%, #c9184a 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-bottom: 15px;
+    }
+
+    .hero-subtitle {
+        font-size: 1.5rem;
+        color: #c9184a;
+        font-weight: 500;
+        margin-bottom: 10px;
+    }
+
+    .hero-description {
+        font-size: 1.1rem;
+        color: #636e72;
+        margin-bottom: 30px;
+    }
+
+    .hero-image {
+        border-radius: 20px;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        animation: float 3s ease-in-out infinite;
+    }
+
+    @@keyframes float {
+        0%, 100% {
+            transform: translateY(0px);
+        }
+
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+
+    /* Section Header */
+    .section-header {
+        margin: 60px 0 40px;
+    }
+
+    .section-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #2d3436;
+        margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+        font-size: 1.1rem;
+        color: #636e72;
+    }
+
+    /* Product Card */
+    .product-card {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        height: 100%;
+    }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(255, 107, 157, 0.25);
+        }
+
+    .product-image {
+        position: relative;
+        overflow: hidden;
+        height: 280px;
+    }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+    .product-card:hover .product-image img {
+        transform: scale(1.15);
+    }
+
+    .product-badge {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        background: linear-gradient(135deg, #ff6b9d 0%, #c9184a 100%);
+        color: white;
+        padding: 6px 15px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        z-index: 2;
+        box-shadow: 0 4px 10px rgba(255, 107, 157, 0.3);
+    }
+
+        .product-badge.sale {
+            background: linear-gradient(135deg, #00b894 0%, #00cec9 100%);
+        }
+
+        .product-badge.new {
+            background: linear-gradient(135deg, #fdcb6e 0%, #e17055 100%);
+        }
+
+    .product-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(201, 24, 74, 0.9);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .product-card:hover .product-overlay {
+        opacity: 1;
+    }
+
+    .product-overlay .btn {
+        transform: translateY(20px);
+        transition: transform 0.3s ease;
+    }
+
+    .product-card:hover .product-overlay .btn {
+        transform: translateY(0);
+    }
+
+    .product-info {
+        padding: 20px;
+    }
+
+    .product-name {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #2d3436;
+        margin-bottom: 10px;
+        min-height: 50px;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .product-rating {
+        color: #ffd700;
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+    }
+
+        .product-rating span {
+            color: #95a5a6;
+            font-size: 0.85rem;
+            margin-left: 5px;
+        }
+
+    .product-price {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .price-current {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #c9184a;
+    }
+
+    .price-old {
+        font-size: 1rem;
+        color: #95a5a6;
+        text-decoration: line-through;
+    }
+
+    /* CTA Section */
+    .cta-section {
+        background: linear-gradient(135deg, #ff6b9d 0%, #c9184a 100%);
+        padding: 60px 40px;
+        border-radius: 20px;
+        color: white;
+        margin-top: 60px;
+    }
+
+        .cta-section h3 {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .cta-section p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .cta-section .btn-primary {
+            background: white;
+            color: #c9184a;
+            border: none;
+            font-weight: 600;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+        }
+
+            .cta-section .btn-primary:hover {
+                background: #fff5f7;
+                transform: translateY(-3px);
+                box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            }
+
+    /* Responsive */
+    @@media (max-width: 768px) {
+        .hero-title {
+            font-size: 2.5rem;
+        }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+        }
+
+        .section-title {
+            font-size: 2rem;
+        }
+
+        .product-image {
+            height: 220px;
+        }
+    }
+</style>

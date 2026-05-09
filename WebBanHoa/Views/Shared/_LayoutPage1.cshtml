@@ -1,0 +1,553 @@
+﻿@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@ViewBag.Title - FlowerShop</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+
+    <!-- Icon -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            height: 100%;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+            background: linear-gradient(135deg, #fff5f7 0%, #fff9fa 100%);
+        }
+
+        /* ============ TOP BAR ============ */
+        .top-bar {
+            background: linear-gradient(135deg, #ff6b9d 0%, #c9184a 100%);
+            color: white;
+            padding: 8px 0;
+            font-size: 0.85rem;
+        }
+
+            .top-bar a {
+                color: white;
+                text-decoration: none;
+                margin: 0 12px;
+                transition: opacity 0.3s;
+            }
+
+                .top-bar a:hover {
+                    opacity: 0.8;
+                }
+
+            .top-bar i {
+                margin-right: 5px;
+            }
+
+        /* ============ MAIN NAVBAR ============ */
+        .main-navbar {
+            background: #ffffff;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 2rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #ff6b9d 0%, #c9184a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .logo-icon {
+            font-size: 2.2rem;
+            background: linear-gradient(135deg, #ff6b9d 0%, #c9184a 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .nav-link {
+            font-size: 0.95rem;
+            font-weight: 500;
+            color: #2d3436 !important;
+            padding: 8px 20px !important;
+            margin: 0 5px;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+            .nav-link:hover {
+                background: linear-gradient(135deg, #ffe0e9 0%, #ffd4e0 100%);
+                color: #c9184a !important;
+                transform: translateY(-2px);
+            }
+
+            .nav-link.active {
+                background: linear-gradient(135deg, #ff6b9d 0%, #c9184a 100%);
+                color: white !important;
+            }
+
+        /* Giỏ hàng */
+        .cart-link {
+            background: linear-gradient(135deg, #ff6b9d 0%, #c9184a 100%);
+            color: white !important;
+            padding: 10px 25px !important;
+            border-radius: 30px;
+            font-weight: 600;
+            box-shadow: 0 4px 15px rgba(255, 107, 157, 0.3);
+            transition: all 0.3s ease;
+        }
+
+            .cart-link:hover {
+                transform: translateY(-3px);
+                box-shadow: 0 6px 20px rgba(255, 107, 157, 0.4);
+            }
+
+        .cart-badge {
+            background: #ffd700;
+            color: #c9184a;
+            font-weight: bold;
+            font-size: 0.75rem;
+            padding: 3px 8px;
+            border-radius: 50%;
+            margin-left: 5px;
+        }
+
+        /* Search box */
+        .search-wrapper {
+            position: relative;
+            max-width: 350px;
+        }
+
+        .search-input {
+            border: 2px solid #ffe0e9;
+            border-radius: 30px;
+            padding: 10px 45px 10px 20px;
+            width: 100%;
+            transition: all 0.3s ease;
+        }
+
+            .search-input:focus {
+                border-color: #ff6b9d;
+                box-shadow: 0 0 0 3px rgba(255, 107, 157, 0.1);
+                outline: none;
+            }
+
+        .search-btn {
+            position: absolute;
+            right: 5px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: linear-gradient(135deg, #ff6b9d 0%, #c9184a 100%);
+            border: none;
+            border-radius: 50%;
+            width: 38px;
+            height: 38px;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+            .search-btn:hover {
+                transform: translateY(-50%) scale(1.1);
+            }
+
+        /* ============ MAIN CONTENT ============ */
+        .main-content {
+            flex: 1;
+            padding: 40px 0;
+        }
+
+        /* ============ PROMO BANNER ============ */
+        .promo-banner {
+            background: linear-gradient(135deg, #ff6b9d 0%, #c9184a 100%);
+            color: white;
+            padding: 12px 0;
+            text-align: center;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            animation: slideDown 0.5s ease-out;
+        }
+
+        @@keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .promo-banner i {
+            margin-right: 8px;
+            animation: pulse 2s infinite;
+        }
+
+        @@keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.2);
+            }
+        }
+
+        /* ============ FOOTER ============ */
+        .footer {
+            background: linear-gradient(135deg, #2d3436 0%, #1a1d1f 100%);
+            color: #ecf0f1;
+            padding: 50px 0 20px;
+            margin-top: 60px;
+        }
+
+        .footer-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #ff6b9d;
+            margin-bottom: 20px;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+            .footer-links li {
+                margin-bottom: 12px;
+            }
+
+            .footer-links a {
+                color: #bdc3c7;
+                text-decoration: none;
+                transition: all 0.3s ease;
+                display: inline-block;
+            }
+
+                .footer-links a:hover {
+                    color: #ff6b9d;
+                    transform: translateX(5px);
+                }
+
+        .footer-social {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icon {
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 107, 157, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ff6b9d;
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+
+            .social-icon:hover {
+                background: #ff6b9d;
+                color: white;
+                transform: translateY(-5px);
+            }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 40px;
+            padding-top: 25px;
+            text-align: center;
+            color: #95a5a6;
+        }
+
+            .footer-bottom a {
+                color: #ff6b9d;
+                text-decoration: none;
+            }
+
+        /* ============ RESPONSIVE ============ */
+        @@media (max-width: 991px) {
+            .navbar-brand {
+                font-size: 1.5rem;
+            }
+
+            .search-wrapper {
+                margin-top: 15px;
+                max-width: 100%;
+            }
+
+            .nav-link {
+                margin: 5px 0;
+            }
+        }
+
+        /* Hiệu ứng hover cho các card sản phẩm (có thể dùng ở trang khác) */
+        .product-card {
+            transition: all 0.3s ease;
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+            .product-card:hover {
+                transform: translateY(-10px);
+                box-shadow: 0 15px 35px rgba(255, 107, 157, 0.2);
+            }
+    </style>
+</head>
+<body>
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <a href="tel:0123456789"><i class="bi bi-telephone-fill"></i>Hotline: 0938.718.253</a>
+                    <a href="mailto:flowershop@gmail.com"><i class="bi bi-envelope-fill"></i></a>
+                </div>
+                <div>
+                    <a href="#"><i class="bi bi-clock-fill"></i>Giao hàng 24/7</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROMO BANNER -->
+    <div class="promo-banner">
+        <i class="bi bi-gift-fill"></i>
+        🎉 KHUYẾN MÃI ĐẶC BIỆT - GIẢM NGAY 30% CHO ĐON HÀNG ĐẦU TIÊN - MIỄN PHÍ SHIP TỪ 500K 🎉
+    </div>
+
+    <!-- MAIN NAVBAR -->
+    <nav class="navbar navbar-expand-lg main-navbar">
+        <div class="container">
+            <a class="navbar-brand" href="@Url.Action("Index", "Home")">
+                <span class="logo-icon">🌺</span>
+                FlowerShop
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link @(ViewContext.RouteData.Values["controller"].ToString() == "Home" ? "active" : "")"
+                           href="@Url.Action("Index","Home")">
+                            Trang chủ
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link @(ViewContext.RouteData.Values["controller"].ToString() == "SanPham" ? "active" : "")"
+                           href="@Url.Action("Index","SanPham")">
+                            Sản phẩm
+                        </a>
+                        @*@Html.DropDownListFor(r=>r.CategoryId,new SelectList(ViewBag.lcate,"CategoryId","Name"),"Vui lòng chọn", new { @class="form-control"})*@
+                    </li>
+
+
+                    @if (Session["ROLE"] != null && Session["ROLE"].ToString() == "Admin")
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link text-danger fw-bold"
+                               href="@Url.Action("Index","AdminSanPham")">
+                                <i class="bi bi-shield-lock-fill"></i> Quản lý sản phẩm
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-danger fw-bold"
+                               href="@Url.Action("Index","Donhang")">
+                                <i class="bi bi-shield-lock-fill"></i> Quản lý đơn hàng
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-danger fw-bold"
+                               href="@Url.Action("Index","NguoiDung")">
+                                <i class="bi bi-shield-lock-fill"></i> Quản trị người dùng
+                            </a>
+                        </li>
+                    }
+                    else
+                    {
+                        <li class="nav-item">
+                            <a class="nav-link @(ViewContext.RouteData.Values["action"].ToString() == "About" ? "active" : "")"
+                               href="@Url.Action("About","Home")">
+                                Giới thiệu
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            @Html.ActionLink("Liên hệ", "Contact", "Home", null, new { @class = "nav-link" })
+                        </li>
+                    }
+                </ul>
+
+                <!-- Search box -->
+                <div class="d-flex align-items-center gap-3">
+                    @using (Html.BeginForm("Search", "SanPham", FormMethod.Get, new { @class = "search-wrapper" }))
+                    {
+                        @Html.TextBox("keyword", null, new { @class = "search-input width-25", placeholder = "Tìm kiếm hoa tươi..." })
+                        <button class="search-btn" type="submit">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    }
+                    <!-- USER ACCOUNT -->
+                    <div class="dropdown">
+                        <a class="nav-link dropdown-toggle d-flex align-items-center gap-1"
+                           href="#" role="button" data-bs-toggle="dropdown">
+                            <i class="bi bi-person-circle fs-5"></i>
+                            <span>Tài khoản</span>
+                        </a>
+
+                        <ul class="dropdown-menu dropdown-menu-end shadow rounded-3">
+                            @if (Session["USER"] == null)
+                            {
+                                <li>
+                                    <a class="dropdown-item" href="@Url.Action("Login","Account")">
+                                        <i class="bi bi-box-arrow-in-right"></i> Đăng nhập
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="@Url.Action("Register","Account")">
+                                        <i class="bi bi-person-plus"></i> Đăng ký
+                                    </a>
+                                </li>
+                            }
+                            else
+                            {
+                                <li class="dropdown-item text-muted">
+                                    Xin chào <strong>@Session["USERNAME"]</strong>
+                                </li>
+                                <li><hr class="dropdown-divider" /></li>
+                                <li>
+                                    <a class="dropdown-item text-danger" href="@Url.Action("Logout","Account")">
+                                        <i class="bi bi-box-arrow-right"></i> Đăng xuất
+                                    </a>
+                                </li>
+                            }
+                        </ul>
+                    </div>
+
+
+                    <!-- Giỏ hàng -->
+                    <a class="cart-link" href="@Url.Action("Index","GioHang")">
+                        <i class="bi bi-bag-heart-fill"></i> Giỏ hàng
+                        @if (ViewBag.CartCount != null && ViewBag.CartCount > 0)
+                        {
+                            <span class="cart-badge">@ViewBag.CartCount</span>
+                        }
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <div class="container main-content">
+        @RenderBody()
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <!-- Cột 1: Về chúng tôi -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4 class="footer-title">FlowerShop</h4>
+                    <p class="mb-3">Chuyên cung cấp hoa tươi cao cấp, giao hàng nhanh chóng tận nơi. Mang yêu thương đến mọi nhà!</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <!-- Cột 2: Liên kết nhanh -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4 class="footer-title">Liên Kết</h4>
+                    <ul class="footer-links">
+                        <li><a href="@Url.Action("Index", "Home")"><i class="bi bi-chevron-right"></i> Trang chủ</a></li>
+                        <li><a href="@Url.Action("Index", "SanPham")"><i class="bi bi-chevron-right"></i> Sản phẩm</a></li>
+                        <li><a href="@Url.Action("About", "Home")"><i class="bi bi-chevron-right"></i> Giới thiệu</a></li>
+                        <li><a href="@Url.Action("Contact", "Home")"><i class="bi bi-chevron-right"></i> Liên hệ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 3: Hỗ trợ -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4 class="footer-title">Hỗ Trợ</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="bi bi-chevron-right"></i> Chính sách đổi trả</a></li>
+                        <li><a href="#"><i class="bi bi-chevron-right"></i> Chính sách bảo mật</a></li>
+                        <li><a href="#"><i class="bi bi-chevron-right"></i> Hướng dẫn đặt hàng</a></li>
+                        <li><a href="#"><i class="bi bi-chevron-right"></i> Câu hỏi thường gặp</a></li>
+                    </ul>
+                </div>
+
+                <!-- Cột 4: Liên hệ -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h4 class="footer-title">Liên Hệ</h4>
+                    <ul class="footer-links">
+                        <li><i class="bi bi-geo-alt-fill text-danger"></i> Hồ Chí Minh, Việt Nam</li>
+                        <li><i class="bi bi-telephone-fill text-danger"></i> 0123.456.789</li>
+                        <li><i class="bi bi-envelope-fill text-danger"></i> hoangthangluong2005@gmail.com</li>
+                        <li><i class="bi bi-clock-fill text-danger"></i> 24/7 - Giao hàng mọi lúc</li>                       
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="mb-0">© @DateTime.Now.Year <strong>FlowerShop</strong></a></p>
+                <p class="mb-0 mt-2">Made with <i class="bi bi-heart-fill text-danger"></i> in Vietnam</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Smooth scroll -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>

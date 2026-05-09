@@ -1,0 +1,78 @@
+﻿@model WebBanHoa.Models.Flower_Product
+@{
+    ViewBag.Title = "Chỉnh sửa sản phẩm";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<div class="container py-5" style="max-width: 750px;">
+    <h2 class="fw-bold text-primary mb-4">✏️ Chỉnh sửa sản phẩm</h2>
+
+    <div class="card shadow-sm border-0">
+        <div class="card-body p-4">
+
+            @using (Html.BeginForm())
+            {
+                @Html.AntiForgeryToken()
+                @Html.HiddenFor(m => m.FlowerId)
+
+                <!-- TÊN SẢN PHẨM -->
+                <div class="mb-3">
+                    @Html.LabelFor(m => m.Name, new { @class = "form-label fw-bold" })
+                    @Html.TextBoxFor(m => m.Name, new { @class = "form-control" })
+                    <small class="text-danger">@Html.ValidationMessageFor(m => m.Name)</small>
+                </div>
+
+                <!-- GIÁ -->
+                <div class="mb-3">
+                    @Html.LabelFor(m => m.Price, new { @class = "form-label fw-bold" })
+                    @Html.TextBoxFor(m => m.Price, new { @class = "form-control" })
+                    <small class="text-danger">@Html.ValidationMessageFor(m => m.Price)</small>
+                </div>
+
+                <!-- SỐ LƯỢNG -->
+                <div class="mb-3">
+                    @Html.LabelFor(m => m.Quantity, new { @class = "form-label fw-bold" })
+                    @Html.TextBoxFor(m => m.Quantity, new { @class = "form-control" })
+                    <small class="text-danger">@Html.ValidationMessageFor(m => m.Quantity)</small>
+                </div>
+
+                <!-- MÔ TẢ -->
+                <div class="mb-3">
+                    @Html.LabelFor(m => m.Descriptions, new { @class = "form-label fw-bold" })
+                    @Html.TextAreaFor(m => m.Descriptions, new { @class = "form-control", rows = 4 })
+                </div>
+
+                <!-- ẢNH HIỆN TẠI -->
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Ảnh hiện tại</label><br />
+                    <img src="@Model.ImageUrl" width="120" class="rounded shadow-sm mb-2" />
+                </div>
+
+                <!-- URL ẢNH -->
+                <div class="mb-3">
+                    @Html.LabelFor(m => m.ImageUrl, new { @class = "form-label fw-bold" })
+                    @Html.TextBoxFor(m => m.ImageUrl, new { @class = "form-control" })
+                </div>
+
+                <!-- LOẠI HOA -->
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Loại hoa</label>
+                    @Html.DropDownList("CategoryId", null, "-- Chọn loại hoa --", new { @class = "form-select" })
+                </div>
+
+                <!-- NHÀ CUNG CẤP -->
+                <div class="mb-3">
+                    <label class="form-label fw-bold">Nhà cung cấp</label>
+                    @Html.DropDownList("SupplierId", null, "-- Chọn nhà cung cấp --", new { @class = "form-select" })
+                </div>
+
+                <!-- BUTTONS -->
+                <div class="mt-4 d-flex gap-2">
+                    <button class="btn btn-primary px-4">💾 Cập nhật</button>
+                    @Html.ActionLink("← Quay lại", "Index", null, new { @class = "btn btn-secondary px-4" })
+                </div>
+
+            }
+        </div>
+    </div>
+</div>

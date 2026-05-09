@@ -1,0 +1,209 @@
+﻿@model IEnumerable<WebBanHoa.Models.Flower_Product>
+@{
+    ViewBag.Title = "Sản phẩm";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<h2 class="text-center mt-4 mb-5">Danh sách hoa</h2>
+@using (Html.BeginForm("Index", "SanPham", FormMethod.Get))
+{
+    <div class="form-group w-25 mb-4">
+        @Html.DropDownList(
+            "categoryId",
+            (SelectList)ViewBag.CategoryId,
+            "— Chọn loại hoa —",
+            new
+            {
+                @class = "form-control",
+                onchange = "this.form.submit()"
+            }
+        )
+    </div>
+}
+    <div class="md-3 row">
+        @foreach (var item in Model)
+        {
+
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="product-card">
+
+                    <!-- IMAGE + OVERLAY + BADGE -->
+                    <div class="product-image">
+                        <img src="@item.ImageUrl" alt="@item.Name">
+
+                        <!-- Badge giữ đúng style -->
+                        <div class="product-badge">
+                            @(item.Price > 600000 ? "Hot" : "New" )
+                        </div>
+
+                        <!-- Overlay giữ y nguyên -->
+                        <div class="product-overlay">
+                            <a href="@Url.Action("ChiTiet", "SanPham", new { id = item.FlowerId })"
+                               class="btn btn-light btn-sm">
+                                <i class="bi bi-eye"></i> Xem
+                            </a>
+
+                            <a href="@Url.Action("AddToCart", "GioHang", new { id = item.FlowerId })"
+                               class="btn btn-danger btn-sm">
+                                <i class="bi bi-cart-plus"></i> Mua
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- TEXT INFO -->
+                    <div class="product-info">
+                        <h5 class="product-name">@item.Name</h5>
+
+                        <div class="product-rating">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-half"></i>
+                            <span>(100+)</span>
+                        </div>
+
+                        <div class="product-price">
+                            <span class="price-current">@item.Price.ToString("N0")₫</span>
+
+                            @if (item.Price > 500000)
+                            {
+                                <span class="price-old">@((item.Price + 150000).ToString("N0"))₫</span>
+                            }
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        }
+    </div>
+
+<style>
+    .product-card {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        height: 100%;
+    }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(255, 107, 157, 0.25);
+        }
+
+    .product-image {
+        position: relative;
+        overflow: hidden;
+        height: 280px;
+    }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+    .product-card:hover .product-image img {
+        transform: scale(1.15);
+    }
+
+    .product-badge {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        background: linear-gradient(135deg, #ff6b9d 0%, #c9184a 100%);
+        color: white;
+        padding: 6px 15px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        z-index: 2;
+        box-shadow: 0 4px 10px rgba(255, 107, 157, 0.3);
+    }
+
+        .product-badge.sale {
+            background: linear-gradient(135deg, #00b894 0%, #00cec9 100%);
+        }
+
+        .product-badge.new {
+            background: linear-gradient(135deg, #fdcb6e 0%, #e17055 100%);
+        }
+
+    .product-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(201, 24, 74, 0.9);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .product-card:hover .product-overlay {
+        opacity: 1;
+    }
+
+    .product-overlay .btn {
+        transform: translateY(20px);
+        transition: transform 0.3s ease;
+    }
+
+    .product-card:hover .product-overlay .btn {
+        transform: translateY(0);
+    }
+
+    .product-info {
+        padding: 20px;
+    }
+
+    .product-name {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #2d3436;
+        margin-bottom: 10px;
+        min-height: 50px;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+    }
+
+    .product-rating {
+        color: #ffd700;
+        font-size: 0.9rem;
+        margin-bottom: 10px;
+    }
+
+        .product-rating span {
+            color: #95a5a6;
+            font-size: 0.85rem;
+            margin-left: 5px;
+        }
+
+    .product-price {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .price-current {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #c9184a;
+    }
+
+    .price-old {
+        font-size: 1rem;
+        color: #95a5a6;
+        text-decoration: line-through;
+    }
+</style>

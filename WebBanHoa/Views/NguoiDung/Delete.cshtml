@@ -1,0 +1,49 @@
+﻿@model WebBanHoa.Models.UserAccount
+
+@{
+    ViewBag.Title = "Delete";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<div class="row justify-content-center">
+    <div class="col-md-6 col-lg-5">
+        <div class="card shadow-lg border-0 rounded-4">
+            <div class="card-header bg-danger text-white text-center rounded-top-4">
+                <h4 class="mb-0">
+                    <i class="bi bi-exclamation-triangle-fill"></i> Xác nhận xoá
+                </h4>
+            </div>
+
+            <div class="card-body p-4 text-center">
+                <p class="fs-5 mb-3">
+                    Bạn có chắc chắn muốn xoá tài khoản:
+                </p>
+
+                <h5 class="text-danger fw-bold mb-4">
+                    <i class="bi bi-person-circle"></i> @Model.Username
+                </h5>
+
+                <p class="text-muted fst-italic">
+                    Hành động này không thể hoàn tác.
+                </p>
+
+                @using (Html.BeginForm("Delete", "NguoiDung", FormMethod.Post))
+                {
+                    @Html.AntiForgeryToken()
+                    @Html.Hidden("userId", Model.UserId)
+
+                    <div class="d-flex justify-content-between mt-4">
+                        <a href="@Url.Action("Index","NguoiDung")"
+                           class="btn btn-outline-secondary">
+                            <i class="bi bi-arrow-left"></i> Huỷ
+                        </a>
+
+                        <button type="submit" class="btn btn-danger px-4">
+                            <i class="bi bi-trash"></i> Xoá
+                        </button>
+                    </div>
+                }
+            </div>
+        </div>
+    </div>
+</div>

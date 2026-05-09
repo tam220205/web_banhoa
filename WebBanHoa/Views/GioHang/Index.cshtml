@@ -1,0 +1,128 @@
+﻿@model List<WebBanHoa.Models.CartItem>
+@{
+    ViewBag.Title = "Giỏ hàng";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<h2 class="text-center mt-4 mb-4">Giỏ hàng của bạn</h2>
+
+@if (!Model.Any())
+{
+    <div class="text-center">
+        <h4>Giỏ hàng trống</h4>
+        <a href="@Url.Action("Index", "SanPham")" class="btn btn-primary mt-3">Mua sắm ngay</a>
+    </div>
+}
+else
+{
+<table class="table table-bordered">
+    <tr class="bg-light text-center">
+        <th>Sản phẩm</th>
+        <th>Giá</th>
+        <th>Số lượng</th>
+        <th>Thành tiền</th>
+        <th></th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Product.Name</td>
+            <td>@item.Product.Price.ToString("N0") ₫</td>
+
+            <td style="text-align:center;">
+                <div class="qty-box">
+                    <span class="qty-number">@item.Quantity</span>
+
+                    <div class="qty-buttons">
+                        <a href="@Url.Action("Increase", "GioHang", new { id = item.Product.FlowerId })"
+                           class="qty-btn">▲</a>
+
+                        <a href="@Url.Action("Decrease", "GioHang", new { id = item.Product.FlowerId })"
+                           class="qty-btn">▼</a>
+                    </div>
+                </div>
+            </td>
+
+            <td>@((item.Product.Price * item.Quantity).ToString("N0")) ₫</td>
+
+            <td>
+                <a href="@Url.Action("Remove","GioHang", new { id = item.Product.FlowerId })"
+                   class="btn btn-danger btn-sm">Xóa</a>
+            </td>
+        </tr>
+    }
+
+    <tr class="fw-bold">
+        <td colspan="3" class="text-center">Tổng cộng:</td>
+        <td colspan="2" class="text-center" >@ViewBag.Total.ToString("N0") ₫</td>
+    </tr>
+</table>
+
+<div class="text-end">
+    @Html.ValidationMessage("Quantity", new { @class = "text-danger" })
+    <a href="@Url.Action("Checkout", "ThanhToan")" class="btn btn-success btn-lg">
+        Tiến hành thanh toán
+    </a>
+</div>
+    <style>
+        /* Khung chứa số lượng */
+        .qty-box {
+            display: flex;
+            justify-content: center; /* Căn giữa */
+            align-items: center;
+            width: 90px;
+            padding: 6px 10px;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            margin: 0 auto; /* Giúp căn giữa trong cột */
+            position: relative;
+        }
+
+        /* Số hiển thị */
+        .qty-number {
+            font-size: 18px;
+            font-weight: 600;
+            text-align: center;
+            width: 40px;
+        }
+
+        /* Nhóm nút tăng/giảm (ẩn mặc định) */
+        .qty-buttons {
+            position: absolute;
+            right: 6px;
+            top: 50%;
+            transform: translateY(-50%);
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+            opacity: 0; /* ẨN */
+            visibility: hidden; /* Không chiếm chỗ */
+            transition: opacity 0.2s ease;
+        }
+
+        /* Khi hover mới hiện lên */
+        .qty-box:hover .qty-buttons {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        /* Nút tăng giảm */
+        .qty-btn {
+            width: 22px;
+            height: 20px;
+            border: 1px solid #ccc;
+            background: #f7f7f7;
+            font-size: 10px;
+            cursor: pointer;
+            border-radius: 4px;
+            line-height: 17px;
+            text-align: center;
+            transition: 0.2s;
+        }
+
+            .qty-btn:hover {
+                background: #e6e6e6;
+            }
+    </style>
+}

@@ -1,0 +1,89 @@
+﻿@model List<WebBanHoa.Models.UserAccount>
+
+@{
+    ViewBag.Title = "Index";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+}
+
+<div class="card shadow-lg border-0 rounded-4">
+    <div class="card-header bg-danger text-white d-flex justify-content-between align-items-center rounded-top-4">
+        <h4 class="mb-0">
+            <i class="bi bi-people-fill"></i> Quản lý người dùng
+        </h4>
+        <span class="badge bg-light text-danger fs-6">
+            Tổng: @Model.Count()
+        </span>
+    </div>
+
+    <div class="card-body p-4">
+
+        <div class="table-responsive">
+            <table class="table table-hover align-middle text-center">
+                <thead class="table-light">
+                    <tr class="text-uppercase small text-muted">
+                        <th style="width: 10%">ID</th>
+                        <th style="width: 35%">Tên đăng nhập</th>
+                        <th style="width: 20%">Quyền</th>
+                        <th style="width: 35%">Chức năng</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @if (!Model.Any())
+                    {
+                        <tr>
+                            <td colspan="4" class="py-4 text-muted fst-italic">
+                                <i class="bi bi-info-circle"></i> Chưa có người dùng nào
+                            </td>
+                        </tr>
+                    }
+                    else
+                    {
+                        foreach (var item in Model)
+                        {
+                            <tr>
+                                <td class="fw-semibold">@item.UserId</td>
+
+                                <td class="text-start">
+                                    <i class="bi bi-person-circle text-danger me-2"></i>
+                                    @item.Username
+                                </td>
+
+                                <td>
+                                    <span class="badge rounded-pill px-3 py-2
+                                        @(item.Role == "Admin" ? "bg-danger" : "bg-secondary")">
+                                        <i class="bi @(item.Role == "Admin" ? "bi-shield-lock-fill" : "bi-person-fill")"></i>
+                                        @item.Role
+                                    </span>
+                                </td>
+
+                                <td>
+                                    <a href="@Url.Action("Edit", "NguoiDung", new { id = item.UserId })"
+                                       class="btn btn-outline-warning btn-sm me-1">
+                                        <i class="bi bi-pencil-square"></i> Sửa
+                                    </a>
+
+                                    @if (item.Role != "Admin")
+                                    {
+                                        <a href="@Url.Action("Delete", "NguoiDung", new { id = item.UserId })"
+                                           class="btn btn-outline-danger btn-sm"
+                                           onclick="return confirm('Bạn có chắc muốn xoá người dùng này?');">
+                                            <i class="bi bi-trash"></i> Xoá
+                                        </a>
+                                    }
+                                    else
+                                    {
+                                        <span class="badge bg-light text-danger ms-2">
+                                            <i class="bi bi-lock-fill"></i> Bảo vệ
+                                        </span>
+                                    }
+                                </td>
+                            </tr>
+                        }
+                    }
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+</div>

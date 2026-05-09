@@ -1,0 +1,177 @@
+﻿@model IEnumerable<WebBanHoa.Models.Flower_Product>
+
+@{
+    ViewBag.Title = "Kết quả tìm kiếm";
+    Layout = "~/Views/Shared/_LayoutPage1.cshtml";
+    var keyword = ViewBag.Keyword as string;
+}
+
+<div class="container">
+
+    <h2 class="text-center mt-4 mb-2">Kết quả tìm kiếm</h2>
+
+    <p class="text-center text-muted mb-5">
+        Từ khóa:
+        <span class="fw-bold text-danger">"@keyword"</span>
+        · Tìm thấy <strong>@Model.Count()</strong> sản phẩm
+    </p>
+
+    <div class="g-4">
+        @foreach (var c in ViewBag.Category)
+        {
+            var itemsByCategory = Model
+                .Where(x => x.CategoryId == c.CategoryId)
+                .ToList();
+
+            if (itemsByCategory.Any())
+            {
+                <div class="row mb-5">
+                    <h3 class="text-center strong mb-3 mt-4">@c.Name</h3>
+
+                    @foreach (var item in itemsByCategory)
+                    {
+                        <div class="col-lg-3 col-md-4 col-sm-6 mb-4">
+                            <div class="product-card">
+
+                                <!-- IMAGE -->
+                                <div class="product-image">
+                                    <img src="@item.ImageUrl" alt="@item.Name" />
+
+                                    <div class="product-badge">
+                                        @(item.Price > 600000 ? "Hot" : "New")
+                                    </div>
+
+                                    <!-- OVERLAY -->
+                                    <div class="product-overlay">
+                                        <a href="@Url.Action("ChiTiet","SanPham", new { id = item.FlowerId })"
+                                           class="btn btn-light btn-sm">
+                                            <i class="bi bi-eye"></i> Xem
+                                        </a>
+
+                                        <a href="@Url.Action("AddToCart","GioHang", new { id = item.FlowerId })"
+                                           class="btn btn-danger btn-sm">
+                                            <i class="bi bi-cart-plus"></i> Mua
+                                        </a>
+                                    </div>
+                                </div>
+
+                                <!-- INFO -->
+                                <div class="product-info">
+                                    <h5 class="product-name">
+                                        @{
+                                            var name = item.Name;
+                                            var kw = keyword;
+                                        }
+
+                                        @if (!string.IsNullOrEmpty(kw) &&
+                                             name.IndexOf(kw, StringComparison.OrdinalIgnoreCase) >= 0)
+                                        {
+                                            @Html.Raw(
+                                                name.Replace(
+                                                    kw,
+                                                    "<span class='text-danger fw-bold'>" + kw + "</span>"
+                                                )
+                                            )
+                                        }
+                                        else
+                                        {
+                                            @name
+                                        }
+                                    </h5>
+
+                                    <div class="product-price">
+                                        <span class="price-current">
+                                            @item.Price.ToString("N0")₫
+                                        </span>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    }
+                </div>
+            }
+        }
+    </div>
+</div>
+
+<!-- ===============================
+     CSS CHỈ CHO SEARCH
+     =============================== -->
+<style>
+    .product-card {
+        background: white;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+        transition: all 0.4s ease;
+        height: 100%;
+    }
+
+        .product-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(255, 107, 157, 0.25);
+        }
+
+    .product-image {
+        position: relative;
+        height: 280px;
+        overflow: hidden;
+    }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+    .product-card:hover .product-image img {
+        transform: scale(1.15);
+    }
+
+    .product-badge {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        background: linear-gradient(135deg, #ff6b9d, #c9184a);
+        color: white;
+        padding: 6px 15px;
+        border-radius: 20px;
+        font-size: 0.85rem;
+        font-weight: 600;
+        z-index: 2;
+    }
+
+    .product-overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(201, 24, 74, 0.9);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .product-card:hover .product-overlay {
+        opacity: 1;
+    }
+
+    .product-info {
+        padding: 20px;
+    }
+
+    .product-name {
+        font-size: 1.1rem;
+        font-weight: 600;
+        min-height: 50px;
+    }
+
+    .product-price .price-current {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: #c9184a;
+    }
+</style>

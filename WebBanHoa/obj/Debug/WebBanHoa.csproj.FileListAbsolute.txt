@@ -1,0 +1,254 @@
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\WebBanHoa.dll.config
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\WebBanHoa.dll
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\WebBanHoa.pdb
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Helpers.dll
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Mvc.dll
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Razor.dll
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.dll
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.dll
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.dll
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Razor.xml
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.xml
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.xml
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.xml
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Helpers.xml
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Mvc.xml
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csprojResolveAssemblyReference.cache
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.dll
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.pdb
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.dll
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.dll
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.xml
+E:\LuuDuLieuSinhVien\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\WebBanHoa.dll.config
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\WebBanHoa.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\WebBanHoa.pdb
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Helpers.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Mvc.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Razor.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Razor.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Helpers.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Mvc.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.AssemblyReference.cache
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.CoreCompileInputs.cache
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.Up2Date
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.pdb
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\Microsoft.Web.Infrastructure.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Initial.resources
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.GenerateResource.cache
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceType.resources
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceToDecimal.resources
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdateFlowerProductFields.resources
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.addValidationForTableDB.resources
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\WebBanHoa.dll.config
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\WebBanHoa.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\WebBanHoa.pdb
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\Microsoft.Web.Infrastructure.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Helpers.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Mvc.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Razor.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Razor.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Helpers.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Mvc.xml
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.AssemblyReference.cache
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Initial.resources
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceType.resources
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceToDecimal.resources
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdateFlowerProductFields.resources
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.addValidationForTableDB.resources
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.GenerateResource.cache
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.CoreCompileInputs.cache
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.Up2Date
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.dll
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.pdb
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Customer_Valid_Phone.resources
+D:\Lập trình web\2001230908_LuongHoangThang_WebBanHoa_1\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Fix_phone_valid.resources
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\WebBanHoa.dll.config
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\WebBanHoa.dll
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\WebBanHoa.pdb
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.dll
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.dll
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\Microsoft.Web.Infrastructure.dll
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Helpers.dll
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Mvc.dll
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Razor.dll
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.dll
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.dll
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.dll
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.xml
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.xml
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Razor.xml
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.xml
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.xml
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.xml
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Helpers.xml
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\bin\System.Web.Mvc.xml
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Initial.resources
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceType.resources
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceToDecimal.resources
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdateFlowerProductFields.resources
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.addValidationForTableDB.resources
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Customer_Valid_Phone.resources
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Fix_phone_valid.resources
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.GenerateResource.cache
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.CoreCompileInputs.cache
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.dll
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.pdb
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csprojAssemblyReference.cache
+E:\2001230908_LuongHoangThang_WebBanHoa_2\2001230908_LuongHoangThang_WebBanHoa\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.CopyComplete
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\WebBanHoa.dll.config
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\WebBanHoa.dll
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\WebBanHoa.pdb
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\EntityFramework.dll
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.dll
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\Microsoft.Web.Infrastructure.dll
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\System.Web.Helpers.dll
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\System.Web.Mvc.dll
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\System.Web.Razor.dll
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.dll
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.dll
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.dll
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\EntityFramework.xml
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.xml
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\System.Web.Razor.xml
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.xml
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.xml
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.xml
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\System.Web.Helpers.xml
+D:\Lập trình web\WebBanHoa\WebBanHoa\bin\System.Web.Mvc.xml
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.AssemblyReference.cache
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Initial.resources
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceType.resources
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceToDecimal.resources
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdateFlowerProductFields.resources
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.addValidationForTableDB.resources
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Customer_Valid_Phone.resources
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Fix_phone_valid.resources
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.GenerateResource.cache
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.CoreCompileInputs.cache
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.Up2Date
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.dll
+D:\Lập trình web\WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.pdb
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\WebBanHoa.dll.config
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\WebBanHoa.dll
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\WebBanHoa.pdb
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\EntityFramework.dll
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.dll
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\Microsoft.Web.Infrastructure.dll
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Helpers.dll
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Mvc.dll
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Razor.dll
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.dll
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.dll
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.dll
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\EntityFramework.xml
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.xml
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Razor.xml
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.xml
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.xml
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.xml
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Helpers.xml
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Mvc.xml
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.AssemblyReference.cache
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Initial.resources
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceType.resources
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceToDecimal.resources
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdateFlowerProductFields.resources
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.addValidationForTableDB.resources
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Customer_Valid_Phone.resources
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Fix_phone_valid.resources
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.AddFKFromCustomerToUserAccount.resources
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.GenerateResource.cache
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.CoreCompileInputs.cache
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.Up2Date
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.dll
+D:\Lập trình web\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.pdb
+E:\DoAn_WebBanHoa\WebBanHoa\bin\WebBanHoa.dll.config
+E:\DoAn_WebBanHoa\WebBanHoa\bin\WebBanHoa.dll
+E:\DoAn_WebBanHoa\WebBanHoa\bin\WebBanHoa.pdb
+E:\DoAn_WebBanHoa\WebBanHoa\bin\EntityFramework.dll
+E:\DoAn_WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.dll
+E:\DoAn_WebBanHoa\WebBanHoa\bin\Microsoft.Web.Infrastructure.dll
+E:\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Helpers.dll
+E:\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Mvc.dll
+E:\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Razor.dll
+E:\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.dll
+E:\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.dll
+E:\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.dll
+E:\DoAn_WebBanHoa\WebBanHoa\bin\EntityFramework.xml
+E:\DoAn_WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.xml
+E:\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Razor.xml
+E:\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.xml
+E:\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.xml
+E:\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.xml
+E:\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Helpers.xml
+E:\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Mvc.xml
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csprojAssemblyReference.cache
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Initial.resources
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceType.resources
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceToDecimal.resources
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdateFlowerProductFields.resources
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.addValidationForTableDB.resources
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Customer_Valid_Phone.resources
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Fix_phone_valid.resources
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.AddFKFromCustomerToUserAccount.resources
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.GenerateResource.cache
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.CoreCompileInputs.cache
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.CopyComplete
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.dll
+E:\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.pdb
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\WebBanHoa.dll.config
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\WebBanHoa.dll
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\WebBanHoa.pdb
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\EntityFramework.dll
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.dll
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\Microsoft.Web.Infrastructure.dll
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Helpers.dll
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Mvc.dll
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Razor.dll
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.dll
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.dll
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.dll
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\EntityFramework.xml
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\EntityFramework.SqlServer.xml
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Razor.xml
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.xml
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Deployment.xml
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Webpages.Razor.xml
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Helpers.xml
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\bin\System.Web.Mvc.xml
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csprojAssemblyReference.cache
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Initial.resources
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceType.resources
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdatePriceToDecimal.resources
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.UpdateFlowerProductFields.resources
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.addValidationForTableDB.resources
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Customer_Valid_Phone.resources
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.Fix_phone_valid.resources
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.Migrations.AddFKFromCustomerToUserAccount.resources
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.GenerateResource.cache
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.CoreCompileInputs.cache
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.csproj.CopyComplete
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.dll
+D:\code\LT WEB\DucTam_LanAnh_HoangThang_Doan_LTWeb\DoAn_WebBanHoa\WebBanHoa\obj\Debug\WebBanHoa.pdb
